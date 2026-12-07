@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Vulnerabilidad de seguridad / Security vulnerability"
+    url: https://github.com/kiuvy-universe/kiupop-app/blob/main/SECURITY.md
+    about: "Repórtala en privado, no en un issue / Report it privately, not in an issue"
+  - name: "Demo en vivo / Live demo"
+    url: https://pop.kiuvy.com
+    about: "Prueba KiuPop sin instalar nada / Try KiuPop without installing anything"

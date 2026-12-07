@@ -1,0 +1,27 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data (make api-host uploads)
+.data/
+
+# Go
+backend/bin/
+*.test
+*.out
+coverage*
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+
+# Local tool state
+.claude/
+.worktrees/
+.tmp/

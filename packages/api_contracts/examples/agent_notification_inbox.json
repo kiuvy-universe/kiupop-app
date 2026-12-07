@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "eventId": "fe8920b50c472d2ebff4a89e5ec60220",
+      "type": "store.published",
+      "templateId": "kiupop.store.published",
+      "createdAt": "2026-11-24T19:00:00Z"
+    },
+    {
+      "eventId": "1c3a89dab6751f371505a40f10e229ba",
+      "type": "store.ready",
+      "templateId": "kiupop.store.ready",
+      "createdAt": "2026-11-24T18:55:00Z"
+    }
+  ]
+}

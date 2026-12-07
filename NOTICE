@@ -1,0 +1,15 @@
+KiuPop
+Copyright 2026 Kiuvy
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material:
+- Plus Jakarta Sans is licensed under the SIL Open Font License 1.1
+  (see apps/web/assets/fonts/OFL-PlusJakartaSans.txt).
+- Two sample-store photos in backend/internal/modules/demo/assets come from
+  Unsplash under the Unsplash License (https://unsplash.com/license), not
+  Apache-2.0: "tulipanes" (...0b03.jpg) by Artiom Vallat and "bombones"
+  (...0b04.jpg) by Hrushi Chavhan.
+
+The Kiuvy, KiuPop and Kiu names, logos and character artwork are trademarks
+of Kiuvy and are not licensed under Apache-2.0 (see TRADEMARKS.md).

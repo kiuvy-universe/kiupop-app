@@ -1,0 +1,27 @@
+name: "Propuesta de funcionalidad / Feature request"
+description: "Una idea para mejorar KiuPop / An idea to improve KiuPop"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problema / Problem"
+      description: "¿Qué le cuesta hoy a un comercio o a su cliente? / What is hard today for a merchant or their customer?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Propuesta / Proposal"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternativas consideradas / Alternatives considered"
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: "Contribución / Contribution"
+      options:
+        - label: "Me gustaría implementarla / I would like to implement it"

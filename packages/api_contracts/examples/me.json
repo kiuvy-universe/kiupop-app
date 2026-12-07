@@ -1,0 +1,29 @@
+{
+  "auth_mode": "emulator",
+  "features": {
+    "ai": false
+  },
+  "stores": [
+    {
+      "slug": "floreria-bella-2",
+      "name": "Florería Bella",
+      "status": "published",
+      "primary": true,
+      "plan_active": true,
+      "session_id": "7a1c2b3d-4e5f-4a6b-8c7d-9e0f1a2b3c4d"
+    },
+    {
+      "slug": "tienda-3f9a1c2e",
+      "name": "Mi tienda",
+      "status": "draft",
+      "primary": false,
+      "plan_active": false,
+      "session_id": "8b2d3c4e-5f6a-4b7c-9d8e-0f1a2b3c4d5e"
+    }
+  ],
+  "user": {
+    "email": "ex1795358828@example.test",
+    "name": "",
+    "provider": "password"
+  }
+}

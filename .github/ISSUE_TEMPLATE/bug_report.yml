@@ -1,0 +1,49 @@
+name: "Reporte de error / Bug report"
+description: "Algo no funciona como debería / Something does not work as expected"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar. **No incluyas claves, tokens, `.env` ni datos personales.** Para vulnerabilidades usa SECURITY.md, no un issue.
+        Thanks for reporting. **Do not include keys, tokens, `.env` files or personal data.** For vulnerabilities follow SECURITY.md, not an issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: "Qué pasó / What happened"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Pasos para reproducir / Steps to reproduce"
+      placeholder: "1. make dev\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Qué esperabas / Expected behavior"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: "Dónde / Where"
+      options:
+        - "Local (make dev)"
+        - "Demo https://pop.kiuvy.com"
+        - "Instancia propia / Self-hosted"
+        - "App Android"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: "Entorno / Environment"
+      placeholder: "commit, SO/OS, navegador/browser, versión de Go/Flutter/Docker"
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs (make logs) o capturas / Logs or screenshots"
+      render: text
